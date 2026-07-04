@@ -1,0 +1,10 @@
+{
+    "linear_regression": {
+        "rmse": 69181.4419,
+        "mae": 49751.7683
+    },
+    "random_forest": {
+        "rmse": 49990.1383,
+        "mae": 32743.4848
+    }
+}
